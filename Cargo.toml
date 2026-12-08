@@ -1,0 +1,26 @@
+[package]
+name = "castplus-discovery"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+name = "castplus_discovery"
+path = "src/lib/mod.rs"
+
+[dependencies]
+aes = "0.8"
+aes-gcm = "0.10"
+clap = { version = "4", features = ["derive"] }
+crypto-bigint = { version = "0.6", features = ["zeroize"] }
+ctr = "0.9"
+ed25519-dalek = "2"
+getrandom = { version = "0.3", features = ["std"] }
+hex = "0.4"
+hkdf = "0.12"
+hmac = "0.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+socket2 = "0.6"
+zeroize = "1"
